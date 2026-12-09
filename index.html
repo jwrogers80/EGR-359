@@ -2715,6 +2715,7 @@ const MODS=[['Stress and Strain Under Axial Load','Average normal, shear and bea
 let heroRAF=0;
 function viewHome(){
   return`<p class="eyebrow" style="margin-top:10px">EGR 359 · Mechanics of Materials</p><h1>Course modules</h1><p class="lead">Each module pairs short theory pages with worked examples, practice you can repeat until it sticks, and an interactive lab.</p>
+  <p class="small">Credit to Dr. Michael Siebold for the structure of this site and the methodology for creating its materials.</p>
   <div class="grid"><a class="mod" href="#m1"><p class="eyebrow">Module 1 · Open</p><h3>Internal Forces in Beams</h3><p>Support reactions, the method of sections, shear and moment functions, and the graphical method for complete V&amp;M diagrams.</p><span class="go">4 topics · Theory + practice · Beam lab →</span></a>
   ${MODS.map((m,i)=>i<10?`<a class="mod" href="#m${i+2}"><p class="eyebrow">Module ${i+2} · Open</p><h3>${m[0]}</h3><p>${m[1]}</p><span class="go">${[5,5,5,5,4,5,4,4,5,3][i]} topics · Theory + practice · ${['Axial lab','Mohr’s circle lab','Tension test lab','Indeterminate bar lab','Torsion lab','Bending stress lab','Shear stress lab','Combined loading lab','Deflection lab','Buckling lab'][i]} →</span></a>`:`<div class="mod off"><p class="eyebrow">Module ${i+2} · Planned</p><h3>${m[0]}</h3><p>${m[1]}</p></div>`).join('')}</div>
   <p class="small">All eleven modules are open.</p>
